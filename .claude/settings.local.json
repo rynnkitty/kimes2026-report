@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(printf \"y\\\\n\")",
+      "Bash(npx create-vite@latest . --template react-ts)",
+      "Bash(cd /tmp)",
+      "Bash(npx create-vite@latest kimes-temp --template react-ts)",
+      "Bash(cp /tmp/kimes-temp/package.json \"D:/1.프로젝트/98.사내해커톤/kimes2026-report/\")",
+      "Bash(cp /tmp/kimes-temp/tsconfig.json \"D:/1.프로젝트/98.사내해커톤/kimes2026-report/\")",
+      "Bash(cp /tmp/kimes-temp/tsconfig.app.json \"D:/1.프로젝트/98.사내해커톤/kimes2026-report/\")",
+      "Bash(cp /tmp/kimes-temp/tsconfig.node.json \"D:/1.프로젝트/98.사내해커톤/kimes2026-report/\")",
+      "Bash(cp /tmp/kimes-temp/vite.config.ts \"D:/1.프로젝트/98.사내해커톤/kimes2026-report/\")",
+      "Bash(cp -r /tmp/kimes-temp/src \"D:/1.프로젝트/98.사내해커톤/kimes2026-report/\")",
+      "Bash(cp -r /tmp/kimes-temp/public \"D:/1.프로젝트/98.사내해커톤/kimes2026-report/\")",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}
